@@ -1,5 +1,10 @@
 [
   {
+    "id": "mxj1osmyujx1m",
+    "name": "VSCode网页版",
+    "url": "https://vscode.dev/?vscode-lang=zh-cn"
+  },
+  {
     "id": "mxj115exajxdw",
     "name": "我的素材库",
     "url": "http://127.0.0.1:8000/"
